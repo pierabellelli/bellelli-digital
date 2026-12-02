@@ -97,6 +97,18 @@ function Home() {
         </div>
       </section>
 
+      <section className="section band-soft" id="progetti">
+        <div className="container">
+          <p className="eyebrow">Progetti indipendenti</p>
+          <h2 className="band-title">Altri progetti</h2>
+          <div className="section-action" style={{ textAlign: "left", marginTop: 16 }}>
+            <h3>The Bow Tie</h3>
+            <p>Un progetto editoriale indipendente sul Customer Success in Italia: strategia, tecnologia e relazioni con i clienti.</p>
+            <a href="https://bowtie.bellelli-digital.com/" className="text-link">Scopri The Bow Tie <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </section>
+
       <CtaBand />
     </Layout>
   );
