@@ -4,12 +4,12 @@ import { Nav } from './Nav'
 import { Footer } from './Footer'
 import {
   WHATSAPP_NUMBER,
-  WHATSAPP_URL,
   maintenance,
   packages,
   smallprint,
   steps,
 } from '../lib/site'
+import { getCampaignSearch, getCampaignWhatsAppUrl } from '../lib/campaign'
 import './Blocks.css'
 
 export function Layout({ children }: { children: ReactNode }) {
@@ -110,7 +110,7 @@ export function Packages({ detailed = false }: { detailed?: boolean }) {
             {detailed && (
               <Link
                 to="/parliamone"
-                search={{ pacchetto: p.name }}
+                search={{ ...getCampaignSearch(), pacchetto: p.name }}
                 className={`btn ${p.featured ? 'btn-primary' : 'btn-secondary'}`}
               >
                 Scegli {p.name}
@@ -147,10 +147,10 @@ export function CtaBand({
           <p>{text}</p>
         </div>
         <div className="cta-band-actions">
-          <Link to="/parliamone" className="btn btn-primary">
+          <Link to="/parliamone" search={getCampaignSearch()} className="btn btn-primary">
             Compila il modulo <span aria-hidden="true">↗</span>
           </Link>
-          <a href={WHATSAPP_URL} className="cta-band-wa" rel="noopener">
+          <a href={getCampaignWhatsAppUrl()} className="cta-band-wa" rel="noopener">
             o su WhatsApp: {WHATSAPP_NUMBER}
           </a>
         </div>

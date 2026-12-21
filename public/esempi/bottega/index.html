@@ -323,5 +323,6 @@ body { overflow-x: clip; }
   cards.forEach(function (c, i) { c.style.transitionDelay = (i % 4) * 90 + 'ms'; io.observe(c); });
 })();
 </script>
+<script>(function(){const p=new URLSearchParams(location.search);document.querySelectorAll('a[href="/attivita-digitale"]').forEach(a=>{const u=new URL(a.getAttribute('href'),location.origin);['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(k=>{if(p.get(k))u.searchParams.set(k,p.get(k).slice(0,160));});u.hash='esempi';a.href=u.href;});})();</script>
 </body>
 </html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Siti di esempio — Bellelli Digital</title>
-<meta name="description" content="Tre siti di esempio per attività locali: bar, freelance e negozio artigiano. Realizzati da Bellelli Digital.">
+<meta name="description" content="Cinque siti di esempio per attività locali: centro estetico, B&B, bar, freelance e negozio artigiano. Realizzati da Bellelli Digital.">
 <link rel="canonical" href="https://bellelli-digital.com/esempi/">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,7 +28,7 @@ body { display: flex; flex-direction: column; background: var(--night); font-fam
 }
 .brand { font-family: "Poppins", system-ui, sans-serif; font-weight: 700; font-size: 18px; color: #fff; text-decoration: none; letter-spacing: -0.02em; }
 .brand span { color: #ff9cc9; }
-.tabs { display: flex; gap: 4px; background: rgba(255,255,255,.08); border-radius: 999px; padding: 4px; }
+.tabs { display: flex; flex-wrap: wrap; gap: 4px; background: rgba(255,255,255,.08); border-radius: 999px; padding: 4px; }
 .tabs button {
   border: 0; background: transparent; color: var(--soft); font: inherit; font-size: 14px; font-weight: 600;
   padding: 9px 16px; border-radius: 999px; cursor: pointer; min-height: 40px;
@@ -52,6 +52,8 @@ iframe { display: block; width: 100%; height: 100%; border: 0; }
 <header class="picker">
   <a class="brand" href="/attivita-digitale">bellelli<span>.digital</span></a>
   <div class="tabs" role="tablist" aria-label="Scegli un esempio">
+    <button role="tab" id="tab-estetica" aria-controls="demo" data-key="estetica">Estetica</button>
+    <button role="tab" id="tab-bb" aria-controls="demo" data-key="bb">B&amp;B</button>
     <button role="tab" id="tab-bar" aria-controls="demo" data-key="bar">Bar</button>
     <button role="tab" id="tab-freelance" aria-controls="demo" data-key="freelance">Freelance</button>
     <button role="tab" id="tab-bottega" aria-controls="demo" data-key="bottega">Negozio artigiano</button>
@@ -59,11 +61,13 @@ iframe { display: block; width: 100%; height: 100%; border: 0; }
   <a class="cta" href="/parliamone">Vuoi un sito così?</a>
 </header>
 <main class="frame" id="demo" role="tabpanel">
-  <iframe id="frame" title="Sito di esempio" src="/esempi/caffe-dorico/"></iframe>
+  <iframe id="frame" title="Sito di esempio" src="/esempi/centro-estetico/"></iframe>
 </main>
 <script>
 (function () {
   var demos = {
+    estetica: { src: '/esempi/centro-estetico/', title: 'Esempio: Luce Studio Beauty' },
+    bb: { src: '/esempi/bb-cilento/', title: 'Esempio: Casa delle Ginestre' },
     bar: { src: '/esempi/caffe-dorico/', title: 'Esempio: bar pasticceria Caffè Dorico' },
     freelance: { src: '/esempi/freelance/', title: 'Esempio: graphic designer freelance Elena Marino' },
     bottega: { src: '/esempi/bottega/', title: 'Esempio: negozio artigiano Bottega Terra Cilento' }
@@ -72,7 +76,7 @@ iframe { display: block; width: 100%; height: 100%; border: 0; }
   var panel = document.getElementById('demo');
   var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
   function show(key, push) {
-    if (!demos[key]) key = 'bar';
+    if (!demos[key]) key = 'estetica';
     tabs.forEach(function (t) {
       var on = t.getAttribute('data-key') === key;
       t.setAttribute('aria-selected', on ? 'true' : 'false');

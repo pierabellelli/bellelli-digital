@@ -68,3 +68,9 @@ Italian only. Routes in `src/routes/`: `/`, `/attivita-digitale`, `/servizi`,
 `/chi-sono`, `/parliamone`, `/blog`, `/blog/<slug>`, `/blog/categoria/<slug>`.
 Prices, steps, WhatsApp and email live in `src/lib/site.ts`.
 The example site is static: `public/esempi/caffe-dorico/index.html`.
+
+## Campagne: attribuzione contatti
+
+Usare URL come https://bellelli-digital.com/attivita-digitale?utm_source=facebook&utm_medium=paid_social&utm_campaign=lancio_gennaio&utm_content=estetica#esempi
+
+Il form contact salva i cinque campi UTM nelle richieste Netlify; aprire Forms → contact → Verified submissions e verificare anche con un invio di prova. Il messaggio precompilato WhatsApp contiene il riferimento campagna (l'utente può modificarlo prima di inviarlo). Non sono conteggiati click, impression o messaggi non inviati. I codici rimangono in memoria durante la navigazione SPA e vengono propagati ai link del modulo; non vengono impostati cookie o pixel. Non inserire dati personali nei parametri UTM. I demo non raccolgono dati e non simulano prenotazioni reali.

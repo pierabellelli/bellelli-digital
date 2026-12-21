@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from 'react'
 import { CONTACT_EMAIL } from '../lib/site'
+import { campaignKeys, getCampaignSearch } from '../lib/campaign'
 import './ContactForm.css'
 
 type Status = 'idle' | 'submitting' | 'success' | 'error'
@@ -35,6 +36,7 @@ export function ContactForm({ initialPackage }: { initialPackage?: string }) {
       pacchetto,
       messaggio: messaggio.trim(),
       'bot-field': botField,
+      ...getCampaignSearch(),
     }).toString()
     setStatus('submitting')
     setErrorCode('')
@@ -81,6 +83,7 @@ export function ContactForm({ initialPackage }: { initialPackage?: string }) {
       aria-busy={status === 'submitting'}
     >
       <input type="hidden" name="form-name" value="contact" />
+      {campaignKeys.map((key) => <input key={key} type="hidden" name={key} value={getCampaignSearch()[key] ?? ''} />)}
       <div className="contact-bot-field" aria-hidden="true">
         <label htmlFor="contact-bot-field">
           Non compilare questo campo
@@ -125,7 +128,7 @@ export function ContactForm({ initialPackage }: { initialPackage?: string }) {
       <label className="contact-consent" htmlFor="privacy">
         <input id="privacy" name="privacy" type="checkbox" required
           checked={privacy} onChange={(e) => setPrivacy(e.target.checked)} />
-        Accetto che i miei dati siano usati solo per rispondere a questa richiesta.
+        Accetto che i miei dati siano usati per rispondere a questa richiesta. Se provengo da una campagna, i relativi codici vengono associati alla richiesta per capire da dove arriva.
       </label>
       <button type="submit" className="btn btn-primary contact-submit" disabled={status === 'submitting'}>
         {status === 'submitting' ? 'Invio in corso…' : 'Invia la richiesta'}{' '}

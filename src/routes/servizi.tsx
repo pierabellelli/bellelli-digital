@@ -15,7 +15,7 @@ const services = [
       'Servizi o menu, orari, mappa e contatti',
       'Pulsanti fissi Chiama e WhatsApp',
       'Testi scritti con te, ottimizzati per Google',
-      'Pubblicazione gratuita, dominio a tuo nome',
+      'Hosting di base gratuito nei limiti del piano, dominio a tuo nome',
     ],
   },
   {

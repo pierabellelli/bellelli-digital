@@ -1,7 +1,10 @@
 import { EXAMPLE_URL } from '../lib/site'
+import { getCampaignSearch } from '../lib/campaign'
 import './ExampleSites.css'
 
 export const exampleSites = [
+  { slug: 'centro-estetico', name: 'Luce Studio Beauty', kind: 'Centro estetico', host: 'bellelli-digital.com/esempi/centro-estetico', text: 'Trattamenti, listino indicativo e richiesta appuntamento in pochi tocchi.' },
+  { slug: 'bb-cilento', name: 'Casa delle Ginestre', kind: 'B&B', host: 'bellelli-digital.com/esempi/bb-cilento', text: 'Camere, servizi, soggiorni e richiesta disponibilità direttamente dal sito.' },
   {
     slug: 'caffe-dorico',
     name: 'Caffè Dorico',
@@ -31,8 +34,10 @@ export function ExampleSites() {
     <div className="ex-grid">
       {exampleSites.map((e) => {
         const url = `${EXAMPLE_URL}${e.slug}/`
+        const campaign = new URLSearchParams(Object.entries(getCampaignSearch())).toString()
+        const href = campaign ? `${url}?${campaign}` : url
         return (
-          <a className="ex-card" key={e.slug} href={url} target="_blank" rel="noopener">
+          <a className="ex-card" key={e.slug} href={href} target="_blank" rel="noopener">
             <div className="ex-browser" aria-hidden="true">
               <div className="ex-bar">
                 <span className="ex-dots">
