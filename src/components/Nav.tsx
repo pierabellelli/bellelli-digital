@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link } from '@tanstack/react-router'
+import { getCampaignSearch } from '../lib/campaign'
 import './Nav.css'
 
 const links = [
@@ -39,6 +40,7 @@ export function Nav() {
             ))}
             <Link
               to="/parliamone"
+              search={getCampaignSearch()}
               className="btn btn-primary nav-cta"
               onClick={() => setOpen(false)}
             >

@@ -2,13 +2,15 @@ import { createFileRoute } from '@tanstack/react-router'
 import { Layout, PageHero } from '../components/Blocks'
 import { ContactForm } from '../components/ContactForm'
 import { ChatPreview } from '../components/ChatPreview'
-import { CONTACT_EMAIL, LINKEDIN_URL, WHATSAPP_NUMBER, WHATSAPP_URL } from '../lib/site'
+import { CONTACT_EMAIL, LINKEDIN_URL, WHATSAPP_NUMBER } from '../lib/site'
+import { getCampaignWhatsAppUrl, readCampaign, type CampaignSearch } from '../lib/campaign'
 import { useSeo } from '../lib/useSeo'
 
-type Search = { pacchetto?: string }
+type Search = CampaignSearch & { pacchetto?: string }
 
 export const Route = createFileRoute('/parliamone')({
   validateSearch: (search: Record<string, unknown>): Search => ({
+    ...readCampaign(search),
     pacchetto: typeof search.pacchetto === 'string' ? search.pacchetto : undefined,
   }),
   component: Parliamone,
@@ -38,7 +40,7 @@ function Parliamone() {
           <aside className="contact-side">
             <div>
               <h2>WhatsApp</h2>
-              <a href={WHATSAPP_URL} className="btn btn-dark" rel="noopener">
+              <a href={getCampaignWhatsAppUrl()} className="btn btn-dark" rel="noopener">
                 Scrivimi su WhatsApp
               </a>
               <p>{WHATSAPP_NUMBER}</p>

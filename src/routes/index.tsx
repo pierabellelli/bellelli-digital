@@ -9,7 +9,7 @@ import {
 import { PostRows } from "../components/BlogParts";
 import { BeforeAfter } from "../components/BeforeAfter";
 import { sortedPosts } from "../content/posts";
-import { WHATSAPP_URL } from "../lib/site";
+import { getCampaignWhatsAppUrl } from "../lib/campaign";
 import { useSeo } from "../lib/useSeo";
 
 export const Route = createFileRoute("/")({
@@ -33,12 +33,12 @@ function Home() {
             Online in 7 giorni. <em>Prezzo fisso.</em>
           </>
         }
-        intro="Sito, scheda Google e AI per rispondere ai clienti. Faccio tutto io, a te serve circa un’ora."
+        intro="Sito, scheda Google e AI per rispondere ai clienti. Faccio tutto io, a te serve circa un’ora. I sette giorni partono dai materiali e dagli accessi ricevuti."
       >
         <Link to="/attivita-digitale" className="btn btn-dark">
           Scopri Attività Digitale
         </Link>
-        <a href={WHATSAPP_URL} className="btn btn-secondary" rel="noopener">
+        <a href={getCampaignWhatsAppUrl()} className="btn btn-secondary" rel="noopener">
           Scrivimi su WhatsApp
         </a>
       </PageHero>

@@ -88,15 +88,15 @@ export const automation = {
     text: 'Il Plus salva solo le richieste del sito in un foglio Google. Qui hai un CRM vero, con email, WhatsApp, promemoria e riepilogo settimanale. Si aggiunge a qualsiasi pacchetto o si richiede da solo.',
   },
   note:
-    'I messaggi WhatsApp automatici hanno un piccolo costo per messaggio applicato da Meta, che ti spiego prima di partire.',
+    'Il prezzo indicato è per la configurazione. Eventuali costi di Meta per i messaggi, dei servizi di automazione, dell’AI o del CRM e l’assistenza, se scelta o prevista dal pacchetto, sono separati; li concordiamo prima dell’avvio.',
 }
 
 export const steps = [
-  { day: 'G0', title: 'Chiamata di 30 minuti', text: 'Mi racconti l’attività e cosa vuoi mettere in evidenza.' },
-  { day: 'G1', title: 'Materiali', text: 'Mi mandi foto, logo e orari, e mi dai accesso alla scheda Google.' },
+  { day: 'Prima', title: 'Chiamata di 30 minuti', text: 'Mi racconti l’attività e cosa vuoi mettere in evidenza.' },
+  { day: 'G1', title: 'Materiali ricevuti', text: 'Ricevo foto, logo, orari e accessi necessari: da qui partono i sette giorni.' },
   { day: 'G2–4', title: 'Costruzione', text: 'Scrivo i testi, creo il sito e sistemo la scheda Google.' },
   { day: 'G5', title: 'Anteprima', text: 'Guardi il sito e chiedi le modifiche.' },
-  { day: 'G7', title: 'Online e formazione', text: 'Pubblichiamo e ti mostro come usare l’AI in un’ora.' },
+  { day: 'G7', title: 'Online e formazione', text: 'Pubblichiamo; nei pacchetti Completo e Plus ti mostro come usare l’AI in un’ora.' },
 ]
 
 export const maintenance = {
@@ -105,4 +105,4 @@ export const maintenance = {
 }
 
 export const smallprint =
-  'Pagamento: 50% all’avvio, 50% alla pubblicazione. Sito, dominio e account restano intestati a te; l’unico costo esterno è il dominio, circa 10-20 € l’anno.'
+  'Pagamento: 50% all’avvio, 50% alla pubblicazione. Il prezzo del pacchetto è una tantum. Sito, dominio e account restano intestati a te. Dominio: circa 10–20 € l’anno; hosting di base gratuito nei limiti del piano. Manutenzione facoltativa: 29 €/mese. Eventuali piani a pagamento di hosting, AI, CRM, automazione o messaggistica sono esclusi e concordati prima dell’avvio.'

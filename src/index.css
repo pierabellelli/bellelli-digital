@@ -196,3 +196,12 @@ main:focus {
     transition: none !important;
   }
 }
+
+/* A mobile contact action stays visible without covering the footer. */
+.btn-wa, .mobile-wa { background: #126c48; color: white; text-decoration: none; }
+.btn-wa:hover, .mobile-wa:hover { background: #0c5136; }
+.mobile-wa { display: none; }
+@media (max-width: 800px) {
+  .mobile-wa { display: inline-flex; align-items: center; justify-content: center; gap: 12px; position: fixed; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); right: 16px; z-index: 50; padding: 12px 22px; border-radius: 999px; min-height: 48px; font-size: 15px; font-weight: 700; box-shadow: 0 5px 22px #0003; }
+  body:has(.mobile-wa) .footer { padding-bottom: 84px; }
+}

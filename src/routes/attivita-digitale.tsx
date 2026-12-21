@@ -2,6 +2,7 @@ import { createFileRoute, Link } from '@tanstack/react-router'
 import { CtaBand, Layout, Packages, PageHero, WeekSteps } from '../components/Blocks'
 import { HeroShowcase } from '../components/HeroShowcase'
 import { ExampleSites } from '../components/ExampleSites'
+import { getCampaignSearch, getCampaignWhatsAppUrl } from '../lib/campaign'
 import { automation } from '../lib/site'
 import { useSeo } from '../lib/useSeo'
 
@@ -16,9 +17,10 @@ const problems = [
 ]
 
 const faqs = [
+  { q: 'Da quando partono i 7 giorni?', a: 'Dalla ricezione di tutti i materiali necessari e degli accessi concordati. Eventuali ritardi nelle approvazioni o nelle verifiche di Google o del dominio possono spostare la pubblicazione.' },
   { q: 'Di chi è il sito?', a: 'Tuo. Dominio e account sono intestati a te, io vengo aggiunta come collaboratrice.' },
   { q: 'Posso modificarlo da solo?', a: 'Le modifiche le faccio io: con la manutenzione una al mese è inclusa, altrimenti costano 35 € l’ora.' },
-  { q: 'Quanto costa ogni anno?', a: 'Solo il dominio, circa 10-20 €. La pubblicazione del sito è gratuita e la manutenzione è facoltativa.' },
+  { q: 'Quanto costa ogni anno?', a: 'Il dominio costa indicativamente 10–20 € l’anno. L’hosting di base è previsto gratuito nei limiti del piano utilizzato. Manutenzione e servizi esterni a pagamento sono separati e ti vengono indicati prima dell’avvio.' },
   { q: 'E se non mi piace?', a: 'Prima della pubblicazione vedi l’anteprima e puoi chiedere fino a 2 giri di modifiche. Il saldo si paga solo quando il sito va online.' },
   { q: 'Le richieste dei clienti dove arrivano?', a: 'Nel pacchetto Plus il modulo del sito salva ogni richiesta in un foglio Google, ti avvisa via email e manda al cliente una risposta automatica. Se vuoi anche email e WhatsApp in un CRM, con promemoria, c’è Contatti in automatico.' },
   { q: 'Lavori anche fuori dal Cilento?', a: 'Sì: chiamata, revisione e formazione si fanno anche in videochiamata.' },
@@ -43,12 +45,13 @@ function AttivitaDigitale() {
         }
         intro="I clienti ti cercano sul telefono prima di entrare o di chiamarti. Ti preparo tutto quello che serve perché ti trovino, e ti insegno a gestirlo."
       >
-        <Link to="/parliamone" className="btn btn-dark">
+        <Link to="/parliamone" search={getCampaignSearch()} className="btn btn-dark">
           Prenota una chiamata di 15 minuti
         </Link>
         <a href="#esempi" className="btn btn-secondary">
           Guarda i siti di esempio
         </a>
+        <a href={getCampaignWhatsAppUrl()} className="btn btn-wa" rel="noopener">Scrivimi su WhatsApp</a>
       </PageHero>
 
       <section className="section section-top-0">
@@ -75,9 +78,9 @@ function AttivitaDigitale() {
           <div className="ex-head">
             <div>
               <p className="eyebrow">Esempi</p>
-              <h2>Tre attività, tre siti.</h2>
+              <h2>Cinque attività, cinque siti.</h2>
             </div>
-            <p>Passa sopra un’anteprima per scorrerla, cliccala per aprire il sito vero.</p>
+            <p>Tocca un’anteprima per aprire il sito di esempio. Da computer puoi anche passarci sopra per scorrerla.</p>
           </div>
           <ExampleSites />
           <p className="section-note">
@@ -90,6 +93,7 @@ function AttivitaDigitale() {
       <section className="section band-soft">
         <div className="container">
           <h2 className="band-title">La tua settimana.</h2>
+          <p className="section-note">I sette giorni decorrono dalla consegna completa di materiali e accessi concordati, salvo ritardi nelle approvazioni o verifiche esterne.</p>
           <WeekSteps detailed />
         </div>
       </section>
@@ -140,7 +144,7 @@ function AttivitaDigitale() {
                 </ul>
                 <Link
                   to="/parliamone"
-                  search={{ pacchetto: 'Contatti in automatico' }}
+                  search={{ ...getCampaignSearch(), pacchetto: 'Contatti in automatico' }}
                   className="btn btn-secondary"
                 >
                   Chiedi informazioni
@@ -166,6 +170,7 @@ function AttivitaDigitale() {
         </div>
       </section>
 
+      <a className="mobile-wa" href={getCampaignWhatsAppUrl()} rel="noopener" aria-label="Scrivimi su WhatsApp">WhatsApp <span aria-hidden="true">↗</span></a>
       <CtaBand
         title="Partiamo?"
         text="In 15 minuti guardiamo insieme la tua scheda Google e ti dico cosa migliorerei. Senza impegno."

@@ -1,5 +1,6 @@
 import { Link } from '@tanstack/react-router'
-import { CONTACT_EMAIL, LINKEDIN_URL, WHATSAPP_NUMBER, WHATSAPP_URL } from '../lib/site'
+import { CONTACT_EMAIL, LINKEDIN_URL, WHATSAPP_NUMBER } from '../lib/site'
+import { getCampaignSearch, getCampaignWhatsAppUrl } from '../lib/campaign'
 import './Footer.css'
 
 export function Footer() {
@@ -23,13 +24,13 @@ export function Footer() {
             </div>
             <div>
               <h2>Inizia</h2>
-              <Link to="/parliamone">Parliamone</Link>
+              <Link to="/parliamone" search={getCampaignSearch()}>Parliamone</Link>
               <a href="/esempi/">Siti di esempio</a>
               <Link to="/risorse">Risorse gratuite</Link>
             </div>
             <div>
               <h2>Contatti</h2>
-              <a href={WHATSAPP_URL} rel="noopener">
+              <a href={getCampaignWhatsAppUrl()} rel="noopener">
                 WhatsApp {WHATSAPP_NUMBER}
               </a>
               <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>

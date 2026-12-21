@@ -40,8 +40,8 @@ const projects: Project[] = [
   },
   {
     kind: 'Siti',
-    name: 'Tre siti di esempio',
-    text: 'Un bar, una bottega di ceramiche, una freelance: i modelli da cui partono i siti di Attività Digitale.',
+    name: 'Cinque siti di esempio',
+    text: 'Un centro estetico, un B&B, un bar, una bottega di ceramiche e una freelance: i modelli da cui partono i siti di Attività Digitale.',
     status: 'Online',
     tags: ['Mobile', 'WhatsApp', 'Scheda Google'],
     to: '/attivita-digitale',
