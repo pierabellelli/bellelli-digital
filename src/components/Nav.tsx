@@ -38,6 +38,7 @@ export function Nav() {
                 {l.label}
               </Link>
             ))}
+            <a href="/audit/" onClick={() => setOpen(false)}>Audit gratuito</a>
             <Link
               to="/parliamone"
               search={getCampaignSearch()}
