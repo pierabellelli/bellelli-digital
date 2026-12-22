@@ -12,7 +12,7 @@ export function Footer() {
             <Link to="/" className="nav-logo">
               bellelli<span>.digital</span>
             </Link>
-            <p>Sito, Google e AI per le attività locali. Capaccio Paestum (SA).</p>
+            <p>Sito, Google e AI per le piccole attività in tutta Italia. Capaccio Paestum (SA).</p>
           </div>
           <nav className="footer-cols" aria-label="Link del sito">
             <div>
@@ -26,6 +26,8 @@ export function Footer() {
               <h2>Inizia</h2>
               <Link to="/parliamone" search={getCampaignSearch()}>Parliamone</Link>
               <a href="/esempi/">Siti di esempio</a>
+              <a href="/#settori">Soluzioni per settore</a>
+              <a href="/audit/">Audit gratuito</a>
               <Link to="/risorse">Risorse gratuite</Link>
             </div>
             <div>

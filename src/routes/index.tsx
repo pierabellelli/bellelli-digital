@@ -19,7 +19,7 @@ export const Route = createFileRoute("/")({
 function Home() {
   useSeo(
     "Bellelli Digital — Sito, Google e AI per attività locali in 7 giorni",
-    "Sito, scheda Google e AI per bar, negozi, artigiani e professionisti: online in 7 giorni a prezzo fisso. Piera Bellelli, Capaccio Paestum.",
+    "Sito, scheda Google e AI per piccole attività in tutta Italia. Prezzi fissi, esempi per settore e audit digitale gratuito. Piera Bellelli.",
     "/",
   );
   return (
@@ -27,7 +27,7 @@ function Home() {
       <PageHero
         big
         visual={<BeforeAfter />}
-        eyebrow="Per bar, negozi, artigiani e professionisti · Capaccio Paestum"
+        eyebrow="Per piccole attività · In tutta Italia"
         title={
           <>
             Online in 7 giorni. <em>Prezzo fisso.</em>
@@ -53,6 +53,17 @@ function Home() {
         </div>
       </section>
 
+      <section className="section" id="settori">
+        <div className="container">
+          <h2 className="band-title">Soluzioni per la tua attività</h2>
+          <div className="features" style={{ marginTop: 24 }}>
+            <div className="feature" style={{ gridTemplateColumns: "1fr" }}><div><h3><a href="/settori/sito-web-centri-estetici-parrucchieri/">Centri estetici e parrucchieri</a></h3><p>Dai trattamenti al prossimo appuntamento.</p></div></div>
+            <div className="feature" style={{ gridTemplateColumns: "1fr" }}><div><h3><a href="/settori/sito-web-bb-case-vacanza/">B&B e case vacanza</a></h3><p>Rendi più semplice chiedere una disponibilità.</p></div></div>
+            <div className="feature" style={{ gridTemplateColumns: "1fr" }}><div><h3><a href="/settori/sito-web-freelance-professionisti/">Freelance e professionisti</a></h3><p>Trasforma il tuo portfolio in richieste pertinenti.</p></div></div>
+            <div className="feature" style={{ gridTemplateColumns: "1fr" }}><div><h3><a href="/settori/sito-web-negozi-artigiani/">Negozi e artigiani</a></h3><p>Fatti trovare prima che il cliente esca di casa.</p></div></div>
+          </div>
+        </div>
+      </section>
       <section className="section-tight">
         <div className="container">
           <WeekSteps />
@@ -85,8 +96,7 @@ function Home() {
             </p>
             <p>
               Vivo a Capaccio, insegno Pilates e appena posso vado a cavallo.
-              Con Bellelli Digital porto lo stesso metodo alle attività della
-              mia zona: spiegare, semplificare, restare disponibile anche dopo.
+              Con Bellelli Digital porto lo stesso metodo alle piccole attività di tutta Italia: spiegare, semplificare, restare disponibile anche dopo.
             </p>
             <Link to="/chi-sono" className="text-link">
               La mia storia <span aria-hidden="true">→</span>
