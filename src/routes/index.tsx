@@ -56,11 +56,11 @@ function Home() {
       <section className="section" id="settori">
         <div className="container">
           <h2 className="band-title">Soluzioni per la tua attività</h2>
-          <div className="features features-3" style={{ marginTop: 24 }}>
-            <div className="feature"><div><h3><a href="/settori/sito-web-centri-estetici-parrucchieri/">Centri estetici e parrucchieri</a></h3><p>Dai trattamenti al prossimo appuntamento.</p></div></div>
-            <div className="feature"><div><h3><a href="/settori/sito-web-bb-case-vacanza/">B&B e case vacanza</a></h3><p>Rendi più semplice chiedere una disponibilità.</p></div></div>
-            <div className="feature"><div><h3><a href="/settori/sito-web-freelance-professionisti/">Freelance e professionisti</a></h3><p>Trasforma il tuo portfolio in richieste pertinenti.</p></div></div>
-            <div className="feature"><div><h3><a href="/settori/sito-web-negozi-artigiani/">Negozi e artigiani</a></h3><p>Fatti trovare prima che il cliente esca di casa.</p></div></div>
+          <div className="features" style={{ marginTop: 24 }}>
+            <div className="feature" style={{ gridTemplateColumns: "1fr" }}><div><h3><a href="/settori/sito-web-centri-estetici-parrucchieri/">Centri estetici e parrucchieri</a></h3><p>Dai trattamenti al prossimo appuntamento.</p></div></div>
+            <div className="feature" style={{ gridTemplateColumns: "1fr" }}><div><h3><a href="/settori/sito-web-bb-case-vacanza/">B&B e case vacanza</a></h3><p>Rendi più semplice chiedere una disponibilità.</p></div></div>
+            <div className="feature" style={{ gridTemplateColumns: "1fr" }}><div><h3><a href="/settori/sito-web-freelance-professionisti/">Freelance e professionisti</a></h3><p>Trasforma il tuo portfolio in richieste pertinenti.</p></div></div>
+            <div className="feature" style={{ gridTemplateColumns: "1fr" }}><div><h3><a href="/settori/sito-web-negozi-artigiani/">Negozi e artigiani</a></h3><p>Fatti trovare prima che il cliente esca di casa.</p></div></div>
           </div>
         </div>
       </section>
