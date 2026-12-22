@@ -43,6 +43,16 @@ function Home() {
         </a>
       </PageHero>
 
+      <section className="section-tight band-soft">
+        <div className="container">
+          <h2 className="band-title">La tua attività sta perdendo clienti online?</h2>
+          <p style={{ marginTop: 12 }}>Ricevi tre consigli personalizzati per migliorare la tua presenza digitale, gratis e senza impegno.</p>
+          <div className="section-action" style={{ textAlign: "left" }}>
+            <a href="/audit/?utm_source=website&amp;utm_medium=internal&amp;utm_campaign=audit_digitale_gratuito" className="btn btn-primary">Richiedi l’audit gratuito →</a>
+          </div>
+        </div>
+      </section>
+
       <section className="section-tight">
         <div className="container">
           <WeekSteps />
