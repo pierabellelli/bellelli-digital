@@ -126,6 +126,11 @@ function Home() {
             <p>Un progetto editoriale indipendente sul Customer Success in Italia: strategia, tecnologia e relazioni con i clienti.</p>
             <a href="https://bowtie.bellelli-digital.com/" className="text-link">Scopri The Bow Tie <span aria-hidden="true">→</span></a>
           </div>
+          <div className="section-action" style={{ textAlign: "left", marginTop: 24 }}>
+            <h3>Albertino Games</h3>
+            <p>Un portfolio di videogiochi indipendenti, creati con la fantasia e il vibe coding.</p>
+            <a href="https://albertinogames.bellelli-digital.com/" className="text-link" target="_blank" rel="noopener noreferrer">Scopri Albertino Games <span aria-hidden="true">→</span></a>
+          </div>
         </div>
       </section>
 
